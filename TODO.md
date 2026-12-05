@@ -66,7 +66,7 @@ aplicados, `og.png` e `sitemap.xml` servidos.
       wordmark de uma cor, `favicon.svg` + `favicon.ico` + `apple-touch-icon.png`,
       `logo.png` novo — 05/12
 - [x] `og.png` refeito com a marca nova e **sem números exatos de inventário**
-      (o antigo mostrava 171 / ~500 / 49 paióis). Modelo em `tools/og.html` — 05/12
+      (o antigo mostrava 171 / ~500 / 49 paióis). Arte oficial da marca: `imagens/og-site-1200x630.png` do kit de marca, que tem os scripts em `_fonte/` — 05/12
 - [x] Fontes servidas do próprio site (`assets/fonts/`), sem Google Fonts — 05/12
 - [x] Página 404 própria (antes caía na página padrão da Netlify) — 05/12
 - [x] Emojis dos cartões trocados por ícones SVG; mockup do hero corrigido no
