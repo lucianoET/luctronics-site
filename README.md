@@ -7,11 +7,10 @@
   </a>
 </p>
 
-<h3 align="center">Toda a manutenção da sua instalação num lugar só</h3>
+<h3 align="center">Controle, monitoramento e gestão de infraestrutura</h3>
 
 <p align="center">
-  Ar-condicionado, elétrica, prédios, instrumentos, veículos e caixas d'água:<br>
-  cada serviço registrado, cada prazo lembrado e cada falha avisada antes de virar problema.
+  Soluções modulares e integradas para sistemas prediais, ativos e manutenção.
 </p>
 
 <p align="center">
@@ -31,12 +30,18 @@
 
 Este repositório é o **site institucional da Luctronics**, publicado em
 [luctronics.com.br](https://luctronics.com.br). A Luctronics instala, integra e mantém
-sistemas eletrônicos e de software para manutenção de instalações: um sistema de gestão
-de manutenção por módulos e sensores sem fio que avisam antes do problema.
+sistemas eletrônicos e de software para controle, monitoramento e gestão de infraestrutura.
+São duas frentes que trabalham juntas:
+
+- **Luctronics CMMS** (`luctronics.cmms`): plataforma de gestão da manutenção
+  (CMMS, *Computerized Maintenance Management System*), organizada em módulos
+  independentes e integrados (`cmms.<módulo>`).
+- **Sensores e equipamentos**: dispositivos IoT sem fio que alimentam a plataforma com
+  medições em tempo real.
 
 ## O que o site apresenta
 
-**Sistema de manutenção**, um módulo por frente de trabalho:
+**Luctronics CMMS**, um módulo por frente de trabalho:
 
 | Módulo | Situação | | Módulo | Situação |
 |---|---|---|---|---|
