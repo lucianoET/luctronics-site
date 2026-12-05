@@ -32,13 +32,14 @@ nav{background:var(--white);border-bottom:1px solid var(--border);padding:0 2.5r
 .nav-mobile-panel a:last-child{border-bottom:none;background:var(--blue);color:#fff;text-align:center;border-radius:8px;margin-top:.75rem;padding:.8rem}
 
 /* HERO */
-.hero{padding:5rem 2.5rem 4rem;max-width:1200px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:center}
+.hero{padding:5rem 2.5rem 4rem;max-width:1200px;margin:0 auto;display:grid;grid-template-columns:1.1fr .9fr;gap:4rem;align-items:center}
 .hero-eyebrow{display:inline-flex;align-items:center;gap:8px;background:#DCFCE7;color:var(--green-dark);font-size:12px;font-weight:700;letter-spacing:.8px;text-transform:uppercase;padding:6px 14px;border-radius:20px;margin-bottom:1.5rem}
 .pulse{width:7px;height:7px;background:currentColor;border-radius:50%;animation:pulse 2s infinite;flex-shrink:0}
 @keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.3;transform:scale(.7)}}
 @media(prefers-reduced-motion:reduce){*{animation:none !important;transition:none !important}}
 h1{font-size:clamp(2rem,4vw,3.2rem);font-weight:900;line-height:1.1;letter-spacing:-1.5px;color:var(--dark);margin-bottom:1.25rem}
 h1 .hl{color:var(--blue)}
+.hero h1{font-size:clamp(2rem,3.6vw,2.9rem)}
 .hero-desc{font-size:1.05rem;color:var(--text2);line-height:1.75;margin-bottom:2rem;max-width:500px}
 .hero-actions{display:flex;gap:.75rem;flex-wrap:wrap}
 .btn-blue{background:var(--blue);color:#fff;padding:13px 24px;border-radius:9px;font-size:15px;font-weight:700;text-decoration:none;border:none;cursor:pointer;display:inline-flex;align-items:center;gap:8px;transition:background .2s}
