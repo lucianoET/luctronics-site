@@ -18,7 +18,7 @@ WA = "5521991398668"
 
 # situação → (classe da página, classe do cartão, rótulo)
 STATUS = {
-    "uso":  ("st-uso",  "ms-active", "Em uso"),
+    "uso":  ("st-uso",  "ms-active", "Em operação"),
     "disp": ("st-uso",  "ms-active", "Disponível"),
     "beta": ("st-beta", "ms-beta",   "Beta"),
     "impl": ("st-impl", "ms-impl",   "Em implantação"),
@@ -26,7 +26,7 @@ STATUS = {
     "dev":  ("st-dev",  "ms-beta",   "Em desenvolvimento"),
 }
 
-# grupo: "uso" = em uso hoje · "impl" = em implantação · "prod" = equipamentos e sensores
+# grupo: "uso" = em operação · "impl" = em implantação · "prod" = equipamentos e sensores
 APPS = [
     dict(slug="ar-condicionado", pasta="sistema", grupo="uso", status="uso",
          nome="Ar-condicionado", titulo="Ar-condicionado com o PMOC em dia",
@@ -259,7 +259,7 @@ APPS = [
 
 POR_SLUG = {a["slug"]: a for a in APPS}
 GRUPOS = [
-    ("uso",  "g-prod", "Em uso hoje"),
+    ("uso",  "g-prod", "Em operação"),
     ("impl", "g-dev",  "Em implantação"),
     ("prod", "g-dev",  "Equipamentos e sensores"),
 ]
@@ -369,7 +369,7 @@ def pagina(a):
 <meta property="og:title" content="{e(titulo)}">
 <meta property="og:description" content="{e(desc)}">
 <meta property="og:url" content="{canon}">
-<meta property="og:image" content="{SITE}/og.png?v=2">
+<meta property="og:image" content="{SITE}/og.png?v=3">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0057FF">
 <link rel="icon" href="/favicon.ico" sizes="32x32">
