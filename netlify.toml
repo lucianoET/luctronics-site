@@ -52,8 +52,16 @@
     Permissions-Policy = "camera=(), microphone=(), geolocation=()"
     Strict-Transport-Security = "max-age=31536000; includeSubDomains"
 
+# PNGs sem hash no nome (og.png, logo.png...): cache de 1 dia, para que trocar a
+# imagem no mesmo endereço chegue a todos. "immutable" só onde o nome muda junto.
 [[headers]]
   for = "/*.png"
+  [headers.values]
+    Cache-Control = "public, max-age=86400"
+
+# Fontes locais (assets/fonts.css). Mudou a fonte? Troque o nome do arquivo.
+[[headers]]
+  for = "/assets/fonts/*"
   [headers.values]
     Cache-Control = "public, max-age=31536000, immutable"
 

@@ -1,0 +1,5 @@
+/* Fontes servidas pelo próprio site (antes vinham do Google Fonts).
+   Inter e JetBrains Mono, subconjunto latino, eixo de peso variável.
+   Licença SIL Open Font License 1.1 — ver assets/fonts/LICENSE.md */
+@font-face{font-family:'Inter';font-style:normal;font-weight:400 900;font-display:swap;src:url(/assets/fonts/inter-latin.woff2) format('woff2')}
+@font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:400 700;font-display:swap;src:url(/assets/fonts/jetbrains-mono-latin.woff2) format('woff2')}

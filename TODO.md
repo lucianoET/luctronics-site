@@ -30,9 +30,6 @@ aplicados, `og.png` e `sitemap.xml` servidos.
       negócio mais que qualquer ajuste de layout.
 - [ ] **Decidir sobre `luctronics.com`.** Não resolve. Registrar e redirecionar para
       o `.com.br`, ou abandonar de vez — hoje está no meio do caminho.
-- [ ] **URL fictícia no mockup do hero:** a barra do navegador mostra
-      `luctronics.com.br/dashboard`, que não existe. Convenção comum de mockup, mas
-      vale trocar por algo verdadeiro quando a demo existir.
 - [ ] **Status do AirQ e do Sentinela na landing.** Ambos aparecem como
       "em desenvolvimento". O AirQ tem bloqueador registrado no firmware
       (alimentação do KY-037/038) — quando destravar, atualizar aqui.
@@ -42,11 +39,6 @@ aplicados, `og.png` e `sitemap.xml` servidos.
 
 ## 🟢 Técnico
 
-- [ ] **Self-host das fontes.** Inter e JetBrains Mono vêm do Google Fonts por CDN.
-      Custa uma requisição a mais no caminho crítico e, com a política de
-      privacidade afirmando que o site não usa rastreamento de terceiros, a fonte
-      externa é uma inconsistência defensável mas incômoda. Dois `.woff2` locais
-      resolvem os dois problemas.
 - [ ] **Lighthouse** com o site já publicado. Nunca foi medido em produção.
 - [ ] **Testar o preview de compartilhamento** de verdade no WhatsApp e no LinkedIn.
       O `og.png` está servido e correto, mas o cache dessas plataformas é próprio.
@@ -54,9 +46,6 @@ aplicados, `og.png` e `sitemap.xml` servidos.
       sem cookie (Plausible, Umami, ou o próprio painel da Netlify) para não
       contradizer o item 2.3 da política de privacidade, que afirma não haver
       pixel nem perfilamento.
-- [ ] **Favicon como arquivo.** Hoje é um SVG inline em data URI no `<head>`.
-      Funciona, mas um `favicon.ico` + `apple-touch-icon.png` cobrem os clientes
-      antigos e o atalho de tela inicial no iOS.
 
 ## 🔵 Manutenção recorrente
 
@@ -73,6 +62,16 @@ aplicados, `og.png` e `sitemap.xml` servidos.
 
 ## Feito
 
+- [x] Marca v1.0 aplicada: símbolo "L" na navegação e no rodapé de todas as páginas,
+      wordmark de uma cor, `favicon.svg` + `favicon.ico` + `apple-touch-icon.png`,
+      `logo.png` novo — 05/12
+- [x] `og.png` refeito com a marca nova e **sem números exatos de inventário**
+      (o antigo mostrava 171 / ~500 / 49 paióis). Arte oficial da marca: `imagens/og-site-1200x630.png` do kit de marca, que tem os scripts em `_fonte/` — 05/12
+- [x] Fontes servidas do próprio site (`assets/fonts/`), sem Google Fonts — 05/12
+- [x] Página 404 própria (antes caía na página padrão da Netlify) — 05/12
+- [x] Emojis dos cartões trocados por ícones SVG; mockup do hero corrigido no
+      celular; URL fictícia `/dashboard` removida — 05/12
+- [x] Dados estruturados (schema.org `Organization`) no `index.html` — 05/12
 - [x] Publicar a versão nova (estava no ar a de agosto, com o título antigo) — 18/09
 - [x] Sincronizar módulos com o sistema em produção: 8 → 12, mais Paióis, Gestão e
       Qualidade, Equipes, Bio e Energia e água — 18/09
