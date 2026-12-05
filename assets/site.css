@@ -109,7 +109,8 @@ h2{font-size:clamp(1.8rem,3vw,2.4rem);font-weight:900;letter-spacing:-1px;line-h
 .card{background:var(--white);border:1.5px solid var(--border);border-radius:var(--radius-lg);padding:1.5rem;transition:all .2s}
 .card:hover{border-color:var(--blue);box-shadow:0 8px 24px rgba(0,87,255,.08);transform:translateY(-2px)}
 .card-icon{width:44px;height:44px;border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:20px;margin-bottom:1rem}
-.ci-blue{background:var(--blue-light)}.ci-amber{background:#FEF3C7}.ci-red{background:#FEF2F2}
+.ci-blue{background:var(--blue-light);color:var(--blue)}.ci-amber{background:#FEF3C7;color:#B45309}.ci-red{background:#FEF2F2;color:#DC2626}
+.card-icon svg,.pub-icon svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 .card h3{font-size:15px;font-weight:700;color:var(--dark);margin-bottom:.5rem}
 .card p{font-size:13px;color:var(--text2);line-height:1.65}
 
@@ -181,7 +182,7 @@ h2{font-size:clamp(1.8rem,3vw,2.4rem);font-weight:900;letter-spacing:-1px;line-h
 .pub-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.25rem;margin-top:2.5rem}
 .pub-card{background:var(--white);border:1.5px solid var(--border);border-radius:var(--radius-lg);padding:1.5rem;transition:all .2s}
 .pub-card:hover{border-color:var(--blue);box-shadow:0 8px 24px rgba(0,87,255,.08);transform:translateY(-2px)}
-.pub-icon{width:48px;height:48px;background:var(--blue-light);border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:22px;margin-bottom:1rem}
+.pub-icon{width:48px;height:48px;background:var(--blue-light);color:var(--blue);border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:22px;margin-bottom:1rem}
 .pub-card h3{font-size:15px;font-weight:700;color:var(--dark);margin-bottom:.4rem}
 .pub-card p{font-size:13px;color:var(--text2);line-height:1.65}
 
@@ -244,7 +245,13 @@ footer{background:var(--dark);padding:3.5rem 2.5rem 2rem}
 }
 @media(max-width:600px){
   .footer-top{grid-template-columns:1fr}
-  .mock-body{grid-template-columns:110px 1fr}
+  .mock-body{grid-template-columns:1fr}
+  .mock-side{display:none}
+  .mock-main{padding:.85rem;min-width:0}
+  .kpi-row{gap:.45rem}
+  .kpi{padding:.6rem}
+  .kpi-v{font-size:18px}
+  .mock-title{font-size:12px}
   nav{padding:0 1.25rem}
   section,.section-wrap{padding:3rem 1.25rem}
   .hero{padding:2.5rem 1.25rem}
