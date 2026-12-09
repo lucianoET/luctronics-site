@@ -23,6 +23,8 @@
 
 # QR codes impressos (cartões/adesivos): o adesivo grava SÓ /q/<slug>; o destino
 # muda aqui sem reimprimir. 302 = temporário (navegador não guarda em cache).
+# 09/12/2026: cmms e refrigeracao saíram do Vercel (pausado em 05/12) para o
+# domínio próprio da produção, atrás do Cloudflare Access.
 [[redirects]]
   from = "/q/aguada"
   to = "/produtos/aguada"
@@ -30,12 +32,12 @@
 
 [[redirects]]
   from = "/q/cmms"
-  to = "https://pmoc-orcin.vercel.app/"
+  to = "https://cmms.cmasm.luctronics.com.br/"
   status = 302
 
 [[redirects]]
   from = "/q/refrigeracao"
-  to = "https://pmoc-orcin.vercel.app/refrigeracao"
+  to = "https://cmms.cmasm.luctronics.com.br/refrigeracao/"
   status = 302
 
 [[redirects]]
