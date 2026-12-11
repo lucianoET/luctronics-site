@@ -1,0 +1,6 @@
+# QR codes impressos (cartões/adesivos): o adesivo grava SÓ /q/<slug>; o destino
+# muda aqui sem reimprimir. 302 = temporário (navegador não guarda em cache).
+/q/aguada        /produtos/aguada                                     302
+/q/cmms          https://cmms.cmasm.luctronics.com.br/                302
+/q/refrigeracao  https://cmms.cmasm.luctronics.com.br/refrigeracao/   302
+/q/*             /                                                    302
