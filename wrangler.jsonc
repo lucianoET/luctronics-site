@@ -1,0 +1,14 @@
+// Site luctronics.com.br na Cloudflare: Worker só de assets (sem código, sem build).
+// A raiz do repo é publicada como está, menos o que está em .assetsignore.
+// URLs limpas: /documentacao serve documentacao.html; /documentacao.html redireciona (307) para /documentacao.
+{
+  "name": "luctronics-site",
+  "compatibility_date": "2026-12-10",
+  "assets": {
+    "directory": ".",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "404-page"
+  },
+  "workers_dev": true,
+  "preview_urls": false
+}

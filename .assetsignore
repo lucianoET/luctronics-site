@@ -1,0 +1,13 @@
+# Arquivos do repositório que NÃO são publicados (equivale aos 404 forçados do netlify.toml)
+.git
+.github
+.gitignore
+.assetsignore
+wrangler.jsonc
+netlify.toml
+README.md
+TODO.md
+tools
+_arquivo
+node_modules
+.wrangler

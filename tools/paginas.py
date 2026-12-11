@@ -266,7 +266,7 @@ GRUPOS = [
 
 
 def url(a):
-    return f"/{a['pasta']}/{a['slug']}.html"
+    return f"/{a['pasta']}/{a['slug']}"
 
 
 def wa_link(texto):
@@ -321,7 +321,7 @@ FOOTER = """<footer>
       </div>
       <div class="footer-col">
         <h5>Materiais</h5>
-        <a href="/documentacao.html">Documentação técnica</a>
+        <a href="/documentacao">Documentação técnica</a>
       </div>
       <div class="footer-col">
         <h5>Contato</h5>
@@ -332,8 +332,8 @@ FOOTER = """<footer>
     <div class="footer-bottom">
       <p>© 2026 Luctronics · Rio de Janeiro, RJ</p>
       <div style="display:flex;gap:1.5rem">
-        <a href="/privacidade.html">Política de Privacidade</a>
-        <a href="/termos.html">Termos de Uso</a>
+        <a href="/privacidade">Política de Privacidade</a>
+        <a href="/termos">Termos de Uso</a>
       </div>
     </div>
   </div>
@@ -478,8 +478,8 @@ def main():
     idx.write_text(s, encoding="utf-8")
 
     hoje = date.today().isoformat()
-    fixas = [("/", "1.0", "monthly"), ("/documentacao.html", "0.6", "monthly"),
-             ("/privacidade.html", "0.3", "yearly"), ("/termos.html", "0.3", "yearly")]
+    fixas = [("/", "1.0", "monthly"), ("/documentacao", "0.6", "monthly"),
+             ("/privacidade", "0.3", "yearly"), ("/termos", "0.3", "yearly")]
     linhas = [f'  <url><loc>{SITE}{u}</loc><lastmod>{hoje}</lastmod><changefreq>{f}</changefreq><priority>{p}</priority></url>'
               for u, p, f in fixas]
     linhas += [f'  <url><loc>{SITE}{url(a)}</loc><lastmod>{hoje}</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>'

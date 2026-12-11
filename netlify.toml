@@ -1,25 +1,12 @@
-# Hospedagem: Netlify (decisão de 18/09/2026 — manter, não migrar para Vercel).
+# LEGADO: a hospedagem passou para a Cloudflare (wrangler.jsonc, _redirects, _headers) em 12/2026.
+# Este arquivo só vale enquanto a Netlify estiver ligada; apagar quando ela for desligada.
 # Site estático, sem build step: a raiz do repo é publicada como está.
 # A pasta _arquivo/ fica fora do deploy por estar no .gitignore.
 [build]
   publish = "."
   command = ""
 
-# URLs limpas: /documentacao em vez de /documentacao.html
-[[redirects]]
-  from = "/documentacao"
-  to = "/documentacao.html"
-  status = 301
-
-[[redirects]]
-  from = "/privacidade"
-  to = "/privacidade.html"
-  status = 301
-
-[[redirects]]
-  from = "/termos"
-  to = "/termos.html"
-  status = 301
+# URLs limpas: a Netlify já serve /documentacao a partir de documentacao.html.
 
 # QR codes impressos (cartões/adesivos): o adesivo grava SÓ /q/<slug>; o destino
 # muda aqui sem reimprimir. 302 = temporário (navegador não guarda em cache).

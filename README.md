@@ -45,23 +45,23 @@ São duas frentes que trabalham juntas:
 
 | Módulo | Situação | | Módulo | Situação |
 |---|---|---|---|---|
-| [Ar-condicionado (PMOC)](https://luctronics.com.br/sistema/ar-condicionado.html) | 🟢 Em uso | | [Equipes](https://luctronics.com.br/sistema/equipes.html) | 🔵 Em implantação |
-| [Calibração](https://luctronics.com.br/sistema/calibracao.html) | 🟢 Em uso | | [Mapa](https://luctronics.com.br/sistema/mapa.html) | 🟡 Beta |
-| [Predial (NBR 5674 / 16747)](https://luctronics.com.br/sistema/predial.html) | 🟢 Em uso | | [Áreas verdes](https://luctronics.com.br/sistema/areas-verdes.html) | 🟡 Beta |
-| [Elétrica](https://luctronics.com.br/sistema/eletrica.html) | 🟢 Em uso | | [Depósitos](https://luctronics.com.br/sistema/depositos.html) | ⚪ Demonstração |
-| [Máquinas de corte](https://luctronics.com.br/sistema/maquinas.html) | 🟢 Em uso | | [Energia e água](https://luctronics.com.br/sistema/energia.html) | ⚪ Demonstração |
-| [Frota](https://luctronics.com.br/sistema/frota.html) | 🟢 Em uso | | | |
-| [Aviso sonoro](https://luctronics.com.br/sistema/aviso-sonoro.html) | 🟢 Em uso | | | |
-| [Gestão e qualidade](https://luctronics.com.br/sistema/gestao.html) | 🟢 Em uso | | | |
+| [Ar-condicionado (PMOC)](https://luctronics.com.br/sistema/ar-condicionado) | 🟢 Em uso | | [Equipes](https://luctronics.com.br/sistema/equipes) | 🔵 Em implantação |
+| [Calibração](https://luctronics.com.br/sistema/calibracao) | 🟢 Em uso | | [Mapa](https://luctronics.com.br/sistema/mapa) | 🟡 Beta |
+| [Predial (NBR 5674 / 16747)](https://luctronics.com.br/sistema/predial) | 🟢 Em uso | | [Áreas verdes](https://luctronics.com.br/sistema/areas-verdes) | 🟡 Beta |
+| [Elétrica](https://luctronics.com.br/sistema/eletrica) | 🟢 Em uso | | [Depósitos](https://luctronics.com.br/sistema/depositos) | ⚪ Demonstração |
+| [Máquinas de corte](https://luctronics.com.br/sistema/maquinas) | 🟢 Em uso | | [Energia e água](https://luctronics.com.br/sistema/energia) | ⚪ Demonstração |
+| [Frota](https://luctronics.com.br/sistema/frota) | 🟢 Em uso | | | |
+| [Aviso sonoro](https://luctronics.com.br/sistema/aviso-sonoro) | 🟢 Em uso | | | |
+| [Gestão e qualidade](https://luctronics.com.br/sistema/gestao) | 🟢 Em uso | | | |
 
 **Equipamentos e sensores:**
 
 | Produto | O que faz | Situação |
 |---|---|---|
-| [Aguada](https://luctronics.com.br/produtos/aguada.html) | Nível das caixas d'água e estado das bombas, sem fio | 🟢 Disponível |
-| [AirQ](https://luctronics.com.br/produtos/airq.html) | Qualidade do ar e desempenho do ar-condicionado | 🟣 Em desenvolvimento |
-| [Câmeras inteligentes](https://luctronics.com.br/produtos/cameras.html) | Alertas com IA sobre as câmeras que você já tem | 🟣 Em desenvolvimento |
-| [Rastreador de veículos](https://luctronics.com.br/produtos/rastreador.html) | Trajeto gravado e enviado sozinho ao voltar à base | 🟣 Em desenvolvimento |
+| [Aguada](https://luctronics.com.br/produtos/aguada) | Nível das caixas d'água e estado das bombas, sem fio | 🟢 Disponível |
+| [AirQ](https://luctronics.com.br/produtos/airq) | Qualidade do ar e desempenho do ar-condicionado | 🟣 Em desenvolvimento |
+| [Câmeras inteligentes](https://luctronics.com.br/produtos/cameras) | Alertas com IA sobre as câmeras que você já tem | 🟣 Em desenvolvimento |
+| [Rastreador de veículos](https://luctronics.com.br/produtos/rastreador) | Trajeto gravado e enviado sozinho ao voltar à base | 🟣 Em desenvolvimento |
 
 > A situação de cada item vem de uma fonte só, `tools/paginas.py`. A tabela acima é um
 > retrato dela; se as duas divergirem, vale o script.
