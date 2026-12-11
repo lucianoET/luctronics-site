@@ -4,9 +4,9 @@ Pendências do site institucional. Contexto e estado completo em `README-ESTADO.
 do projeto Claude "luctronics". Não cobre os apps da plataforma — cada um tem sua
 própria lista no monorepo.
 
-**Estado:** versão nova no ar desde 18/09/2026, na Netlify. Verificado em 20/09:
-todas as páginas 200, redirects de URL limpa funcionando, headers de segurança
-aplicados, `og.png` e `sitemap.xml` servidos.
+**Estado:** no ar na Cloudflare (Worker `luctronics-site`, domínio próprio e DNS na
+Cloudflare) desde 11/12/2026; cada push em `main` publica. Antes, de 18/09 a
+11/12/2026, na Netlify.
 
 ---
 
@@ -18,10 +18,10 @@ aplicados, `og.png` e `sitemap.xml` servidos.
       É o que destrava linkar um sistema real na landing — hoje todo CTA de
       "ver funcionando" cai em agendar demonstração, porque o portal do cliente
       carrega dados operacionais reais e identifica a OM.
-- [ ] **Conectar o repo à Netlify.** O repo já existe:
-      <https://github.com/lucianoET/luctronics-site> (público, `main`). Falta
-      conferir no painel da Netlify se o projeto está em deploy manual e, se
-      estiver, apontá-lo para o repositório — cada commit passa a publicar sozinho.
+- [ ] **Apagar o site e a zona DNS antigos na Netlify.** O DNS já está na Cloudflare;
+      a Netlify não serve mais nada. Depois disso, remover `netlify.toml` do repo.
+- [x] ~~Conectar o repo à hospedagem para publicar a cada commit.~~ Feito na
+      Cloudflare (Workers Builds ligado ao `main`) em 11/12/2026.
 
 ## 🟡 Conteúdo e identidade
 
@@ -43,7 +43,7 @@ aplicados, `og.png` e `sitemap.xml` servidos.
 - [ ] **Testar o preview de compartilhamento** de verdade no WhatsApp e no LinkedIn.
       O `og.png` está servido e correto, mas o cache dessas plataformas é próprio.
 - [ ] **Analytics — decidir se quer.** Hoje não tem nenhum. Se quiser, precisa ser
-      sem cookie (Plausible, Umami, ou o próprio painel da Netlify) para não
+      sem cookie (Plausible, Umami, ou o Web Analytics da Cloudflare) para não
       contradizer o item 2.3 da política de privacidade, que afirma não haver
       pixel nem perfilamento.
 

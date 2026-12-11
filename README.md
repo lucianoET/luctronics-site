@@ -15,7 +15,7 @@
 
 <p align="center">
   <a href="https://luctronics.com.br"><img alt="Site" src="https://img.shields.io/badge/site-luctronics.com.br-0057FF?style=flat-square"></a>
-  <img alt="Hospedagem: Netlify" src="https://img.shields.io/badge/hospedagem-Netlify-00C7B7?style=flat-square&logo=netlify&logoColor=white">
+  <img alt="Hospedagem: Cloudflare Workers" src="https://img.shields.io/badge/hospedagem-Cloudflare%20Workers-F38020?style=flat-square&logo=cloudflare&logoColor=white">
   <img alt="HTML estático" src="https://img.shields.io/badge/HTML-est%C3%A1tico%2C%20sem%20build-0A0F1E?style=flat-square&logo=html5&logoColor=white">
   <img alt="Idioma: português" src="https://img.shields.io/badge/idioma-pt--BR-7EB5FF?style=flat-square">
 </p>
@@ -45,14 +45,14 @@ São duas frentes que trabalham juntas:
 
 | Módulo | Situação | | Módulo | Situação |
 |---|---|---|---|---|
-| [Ar-condicionado (PMOC)](https://luctronics.com.br/sistema/ar-condicionado) | 🟢 Em uso | | [Equipes](https://luctronics.com.br/sistema/equipes) | 🔵 Em implantação |
-| [Calibração](https://luctronics.com.br/sistema/calibracao) | 🟢 Em uso | | [Mapa](https://luctronics.com.br/sistema/mapa) | 🟡 Beta |
-| [Predial (NBR 5674 / 16747)](https://luctronics.com.br/sistema/predial) | 🟢 Em uso | | [Áreas verdes](https://luctronics.com.br/sistema/areas-verdes) | 🟡 Beta |
-| [Elétrica](https://luctronics.com.br/sistema/eletrica) | 🟢 Em uso | | [Depósitos](https://luctronics.com.br/sistema/depositos) | ⚪ Demonstração |
-| [Máquinas de corte](https://luctronics.com.br/sistema/maquinas) | 🟢 Em uso | | [Energia e água](https://luctronics.com.br/sistema/energia) | ⚪ Demonstração |
-| [Frota](https://luctronics.com.br/sistema/frota) | 🟢 Em uso | | | |
-| [Aviso sonoro](https://luctronics.com.br/sistema/aviso-sonoro) | 🟢 Em uso | | | |
-| [Gestão e qualidade](https://luctronics.com.br/sistema/gestao) | 🟢 Em uso | | | |
+| [Ar-condicionado (PMOC)](https://luctronics.com.br/sistema/ar-condicionado) | 🟢 Em operação | | [Equipes](https://luctronics.com.br/sistema/equipes) | 🔵 Em implantação |
+| [Calibração](https://luctronics.com.br/sistema/calibracao) | 🟢 Em operação | | [Mapa](https://luctronics.com.br/sistema/mapa) | 🟡 Beta |
+| [Predial (NBR 5674 / 16747)](https://luctronics.com.br/sistema/predial) | 🟢 Em operação | | [Áreas verdes](https://luctronics.com.br/sistema/areas-verdes) | 🟡 Beta |
+| [Elétrica](https://luctronics.com.br/sistema/eletrica) | 🟢 Em operação | | [Depósitos](https://luctronics.com.br/sistema/depositos) | ⚪ Demonstração |
+| [Máquinas de corte](https://luctronics.com.br/sistema/maquinas) | 🟢 Em operação | | [Energia e água](https://luctronics.com.br/sistema/energia) | ⚪ Demonstração |
+| [Frota](https://luctronics.com.br/sistema/frota) | 🟢 Em operação | | | |
+| [Aviso sonoro](https://luctronics.com.br/sistema/aviso-sonoro) | 🟢 Em operação | | | |
+| [Gestão e qualidade](https://luctronics.com.br/sistema/gestao) | 🟢 Em operação | | | |
 
 **Equipamentos e sensores:**
 
@@ -78,7 +78,11 @@ São duas frentes que trabalham juntas:
 ├── produtos/*.html       uma página por equipamento         ┘ tools/paginas.py
 ├── assets/               site.css e menu.js compartilhados
 ├── tools/paginas.py      fonte única de nomes, situação e números de cada app
-├── netlify.toml          redirects, URLs limpas, QR codes (/q/*) e headers de segurança
+├── wrangler.jsonc        publicação na Cloudflare (Worker `luctronics-site`, só assets)
+├── .assetsignore         arquivos do repo que NÃO vão para o ar
+├── _redirects            QR codes (/q/*) e redirects
+├── _headers              headers de segurança
+├── netlify.toml          legado da Netlify, sai quando o site antigo for apagado
 ├── og.png, logo.png      imagem de compartilhamento e logo
 ├── robots.txt, sitemap.xml
 └── TODO.md               pendências do site
@@ -100,8 +104,8 @@ publique.
   ```bash
   python3 -m http.server 8000   # http://localhost:8000
   ```
-  Os redirects do `netlify.toml` (URLs limpas, `/q/*`) só funcionam na Netlify ou com
-  `netlify dev`.
+  O servidor do Python não aplica `_redirects` nem as URLs limpas. Para ver igual à
+  produção: `npx wrangler dev` (http://localhost:8787).
 
 ### Regras de conteúdo
 
@@ -112,13 +116,22 @@ publique.
 
 ## Publicação
 
-Hospedado na **Netlify**, publicando a raiz do repositório como está
-(`publish = "."`, sem `command`). Os arquivos de trabalho (`tools/`, `_arquivo/`,
-`TODO.md`, `README.md`, `.github/`) são bloqueados com 404 no `netlify.toml` para não
-serem servidos.
+Hospedado na **Cloudflare**, num Worker só de assets (`luctronics-site`), sem código e
+sem build. O Worker está ligado a este repositório: **cada push em `main` publica
+sozinho** em [luctronics.com.br](https://luctronics.com.br). O `www` redireciona (301)
+para o domínio sem `www`.
+
+- `wrangler.jsonc` publica a raiz do repositório; `.assetsignore` tira do ar os arquivos
+  de trabalho (`tools/`, `_arquivo/`, `TODO.md`, `README.md`, `.github/`, configs).
+- URLs limpas: `/documentacao` serve `documentacao.html`, e `/documentacao.html`
+  redireciona para `/documentacao`.
+- `_redirects` cuida dos QR codes impressos (`/q/<slug>`): o destino muda aqui sem
+  reimprimir o adesivo. `_headers` aplica os headers de segurança.
+
+Publicação manual, se precisar:
 
 ```bash
-netlify deploy --prod --dir .
+npx wrangler deploy
 ```
 
 ## Identidade visual
